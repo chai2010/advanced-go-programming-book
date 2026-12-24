@@ -79,7 +79,7 @@ func main() {
 
 对于 CGO 来说，使用动态库和静态库是一样的，因为动态库也必须要有一个小的静态导出库用于链接动态库（Linux 下可以直接链接 so 文件，但是在 Windows 下必须为 dll 创建一个 `.a` 文件用于链接）。我们还是以前面的 number 库为例来说明如何以动态库方式使用。
 
-对于在 macOS 和 Linux 系统下的 gcc 环境，我们可以用以下命令创建 number 库的的动态库：
+对于在 macOS 和 Linux 系统下的 gcc 环境，我们可以用以下命令创建 number 库的动态库：
 
 ```
 $ cd number

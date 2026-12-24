@@ -305,7 +305,7 @@ func (p *HelloService) Hello(request string, reply *string) error {
 }
 ```
 
-基于上下文信息，我们可以方便地为 RPC 服务增加简单的登陆状态的验证：
+基于上下文信息，我们可以方便地为 RPC 服务增加简单的登录状态的验证：
 
 ```go
 type HelloService struct {
@@ -331,4 +331,4 @@ func (p *HelloService) Hello(request string, reply *string) error {
 }
 ```
 
-这样可以要求在客户端连接 RPC 服务时，首先要执行登陆操作，登陆成功后才能正常执行其他的服务。
+这样可以要求在客户端连接 RPC 服务时，首先要执行登录操作，登录成功后才能正常执行其他的服务。
